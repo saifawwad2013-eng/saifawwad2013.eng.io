@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منيو مطعم لقمة وهناء</title>
+    <style>
+        /* إعدادات الخطوط والألوان العامة */
+        @import url('https://googleapis.com');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        body {
+            background-color: #fcf8f2;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* الهيدر وشعار المطعم */
+        header {
+            background-color: #1e1b18;
+            color: #fff;
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom: 5px solid #d4af37;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: #d4af37;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #ccc;
+        }
+
+        /* حاوية المنيو الرئيسية */
+        .menu-container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        /* عناوين الأقسام */
+        .section-title {
+            text-align: center;
+            font-size: 1.8rem;
+            color: #1e1b18;
+            margin: 40px 0 20px 0;
+            padding-bottom: 10px;
+            border-bottom: 2px dashed #d4af37;
+            position: relative;
+        }
+
+        /* شبكة عرض الوجبات */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        /* بطاقة الوجبة الفردية */
+        .menu-item {
+            background: #fff;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.3s ease;
+            border-right: 4px solid #d4af37;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 10px;
+        }
+
+        .item-name {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #1e1b18;
+        }
+
+        .item-price {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #c94c24;
+            white-space: nowrap;
+        }
+
+        .item-description {
+            font-size: 0.95rem;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        /* زر الطلب السريع */
+        .order-btn {
+            background-color: #1e1b18;
+            color: #fff;
+            text-align: center;
+            padding: 8px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background 0.3s ease;
+        }
+
+        .order-btn:hover {
+            background-color: #d4af37;
+            color: #1e1b18;
+        }
+
+        /* الفوتر (أسفل الصفحة) */
+        footer {
+            background-color: #1e1b18;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- قسم الهيدر -->
+    <header>
+        <h1>مطعم لقمة وهناء</h1>
+        <p>أشهى المأكولات الشرقية والغربية بأيدي أمهر الطهاة</p>
+    </header>
+
+    <!-- حاوية المنيو -->
+    <div class="menu-container">
+
+        <!-- قسم الأطباق الرئيسية -->
+        <h2 class="section-title">الأطباق الرئيسية</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div>
+                    <div class="item-header">
+                        <span class="item-name">منسف بلدي بالجميد</span>
+                        <span class="item-price">65 ريال</span>
+                    </div>
+                    <p class="item-description">لحم بلدي طازج مطهو بالجميد الكركي الأصيل، يقدم مع الأرز واللوز المحمص والخبز البلدي.</p>
+                </div>
+                <a href="#" class="order-btn">إضافة للطلب</a>
+            </div>
+
+            <div class="menu-item">
+                <div>
+                    <div class="item-header">
+                        <span class="item-name">برجر لحم فاخر</span>
+                        <span class="item-price">40 ريال</span>
+                    </div>
+                    <p class="item-description">شريحة لحم أنغوس مشوية على الفحم مع الجبن السويسري الذائب، الخس الطازج، وصلصتنا الخاصة.</p>
+                </div>
+                <a href="#" class="order-btn">إضافة للطلب</a>
+            </div>
+
+            <div class="menu-item">
+                <div>
+                    <div class="item-header">
+                        <span class="item-name">باستا ألفريدو بالدجاج</span>
+                        <span class="item-price">45 ريال</span>
+                    </div>
+                    <p class="item-description">مكرونة فوتشيني مغطاة بصلصة الكريمة الغنية مع قطع الدجاج المشوي وفطر المشروم الطازج.</p>
+                </div>
+                <a href="#" class="order-btn">إضافة للطلب</a>
+            </div>
+        </div>
+
+        <!-- قسم المقبلات والسلطات -->
+        <h2 class="section-title">المقبلات والسلطات</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div>
+                    <div class="item-header">
+                        <span class="item-name">سلطة سيزر بالدجاج</span>
+                        <span class="item-price">25 ريال</span>
+                    </div>
+                    <p class="item-description">خس روماني طازج، قطع خبز كروتون مقرمشة، دجاج مشوي، مغطاة بجبنة البارميزان وصلصة السيزر.</p>
+                </div>
+                <a href="#" class="order-btn">إضافة للطلب</a>
+            </div>
+
+            <div class="menu-item">
+                <div>
+                    <div class="item-header">
+                        <span class="item-name">حمص باللحمة والصنوبر</span>
+                        <span class="item-price">20 ريال</span>
+                    </div>
+                    <p class="item-description">حمص ناعم محضر على الطريقة الشامية التقليدية، يعلوه قطع لحم غنم مفرومة وصنوبر محمص.</p>
+                </div>
+                <a href="#" class="order-btn">إضافة للطلب</a>
+            </div>
+        </div>
+
+        <!-- قسم المشروبات والحلويات -->
+        <h2 class="section-title">المشروبات والحلويات</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div>
+                    <div class="item-header">
+                        <span class="item-name">عصير كوكتيل طبيعي</span>
+                        <span class="item-price">15 ريال</span>
+                    </div>
+                    <p class="item-description">مزيج منعش من الفواكه الموسمية الطازجة (فراولة، مانجو، موز بالحليب) بدون سكر مضاف.</p>
+                </div>
+                <a href="#" class="order-btn">إضافة للطلب</a>
+            </div>
+
+            <div class="menu-item">
+                <div>
+                    <div class="item-header">
+                        <span class="item-name">مولتن كيك الشوكولاتة</span>
+                        <span class="item-price">30 ريال</span>
+                    </div>
+                    <p class="item-description">كعكة الشوكولاتة الساخنة والغنية بقلب ذائب، تقدم مع مغرفة من آيس كريم الفانيليا الفاخر.</p>
+                </div>
+                <a href="#" class="order-btn">إضافة للطلب</a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- قسم الفوتر -->
+    <footer>
+        <p>&copy; 2026 جميع الحقوق محفوظة لـ مطعم لقمة وهناء | يسعدنا دائماً خدمتكم</p>
+    </footer>
+
+</body>
+</html>
